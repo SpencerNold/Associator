@@ -1,0 +1,4 @@
+package functionality;
+
+class AssociatorFunctionalityTest {
+}
